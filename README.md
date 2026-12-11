@@ -25,7 +25,6 @@ java LargestElement
 | [SumOfDigits](SumOfDigits.java) | O(log n) | O(1) |
 | [ArrayFrequency](ArrayFrequency.java) | O(n) expected | O(n) |
 | [BubbleSort](BubbleSort.java) | O(n^2) | O(1) |
-| [QueueUsingStacks](QueueUsingStacks.java) | O(1) amortized per operation | O(n) |
 | [MethodOverloading](MethodOverloading.java) | O(1) | O(1) |
 | [MethodOverriding](MethodOverriding.java) | O(1) | O(1) |
 
