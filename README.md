@@ -27,7 +27,3 @@ java LargestElement
 | [BubbleSort](BubbleSort.java) | O(n^2) | O(1) |
 | [MethodOverloading](MethodOverloading.java) | O(1) | O(1) |
 | [MethodOverriding](MethodOverriding.java) | O(1) | O(1) |
-
-## Notes
-
-These are educational examples, not production applications. Complexity refers to the algorithm, excluding input storage and console output. Hash-based operations assume typical hashing performance. Factorial uses small nonnegative inputs to avoid overflow; binary search requires sorted input. Queue removal requires a nonempty queue.
